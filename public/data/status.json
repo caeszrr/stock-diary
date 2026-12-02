@@ -70,21 +70,21 @@
       "expectedCount": 13,
       "actualCount": 0,
       "missingCodes": [
-        "5347",
-        "3707",
-        "5274",
-        "8299",
-        "3260",
-        "3324",
-        "3363",
-        "3163",
-        "3491",
-        "8446",
-        "4577",
-        "00687B"
+        "5371"
       ],
       "resolved": {
-        "5371": "no_history"
+        "3163": "no_history",
+        "3260": "no_history",
+        "3324": "no_history",
+        "3363": "no_history",
+        "3491": "no_history",
+        "3707": "no_history",
+        "4577": "no_history",
+        "5274": "no_history",
+        "5347": "no_history",
+        "8299": "no_history",
+        "8446": "no_history",
+        "00687B": "no_history"
       },
       "stale": false,
       "complete": false,
@@ -96,7 +96,7 @@
       "health": "resolved-empty"
     },
     "us": {
-      "sessionDate": "2026-12-01",
+      "sessionDate": "2026-12-02",
       "expectedCount": 20,
       "actualCount": 20,
       "missingCodes": [],
@@ -122,7 +122,7 @@
       "health": "healthy"
     },
     "idxUs": {
-      "sessionDate": "2026-12-01",
+      "sessionDate": "2026-12-02",
       "expectedCount": 4,
       "actualCount": 4,
       "missingCodes": [],
