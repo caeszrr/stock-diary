@@ -1,17 +1,17 @@
 {
   "tw": {
-    "lastRun": "2026-12-02T05:47:51.988Z",
-    "latestSessionDate": "2026-12-01",
+    "lastRun": "2026-12-03T08:57:03.792Z",
+    "latestSessionDate": "2026-12-03",
     "watchlistCount": 67,
-    "fullMarketCount": 1397,
+    "fullMarketCount": 1396,
     "ok": true,
     "complete": true
   },
   "tpex": {
-    "lastRun": "2026-12-02T05:48:03.067Z",
-    "latestSessionDate": "2026-12-01",
+    "lastRun": "2026-12-03T08:57:14.552Z",
+    "latestSessionDate": "2026-12-03",
     "watchlistCount": 12,
-    "fullMarketCount": 13704,
+    "fullMarketCount": 13766,
     "ok": false,
     "complete": false
   },
@@ -50,7 +50,7 @@
   },
   "coverage": {
     "tw": {
-      "sessionDate": "2026-12-02",
+      "sessionDate": "2026-12-03",
       "expectedCount": 67,
       "actualCount": 67,
       "missingCodes": [],
@@ -58,42 +58,27 @@
       "stale": false,
       "complete": true,
       "fullMarket": {
-        "count": 1397,
-        "snapshotDate": "2026-12-01",
+        "count": 1396,
+        "snapshotDate": "2026-12-02",
         "taiex": true
       },
-      "lastSuccessfulWrite": "2026-12-02T05:47:51.988Z",
-      "health": "healthy"
+      "lastSuccessfulWrite": "2026-12-03T08:57:03.792Z"
     },
     "tpex": {
-      "sessionDate": "2026-12-02",
+      "sessionDate": "2026-12-03",
       "expectedCount": 13,
-      "actualCount": 0,
+      "actualCount": 12,
       "missingCodes": [
         "5371"
       ],
-      "resolved": {
-        "3163": "no_history",
-        "3260": "no_history",
-        "3324": "no_history",
-        "3363": "no_history",
-        "3491": "no_history",
-        "3707": "no_history",
-        "4577": "no_history",
-        "5274": "no_history",
-        "5347": "no_history",
-        "8299": "no_history",
-        "8446": "no_history",
-        "00687B": "no_history"
-      },
+      "resolved": {},
       "stale": false,
       "complete": false,
       "fullMarket": {
-        "count": 13704,
-        "snapshotDate": "2026-12-01"
+        "count": 13766,
+        "snapshotDate": "2026-12-03"
       },
-      "lastSuccessfulWrite": "2026-12-02T05:48:03.066Z",
-      "health": "resolved-empty"
+      "lastSuccessfulWrite": "2026-12-03T08:57:14.552Z"
     },
     "us": {
       "sessionDate": "2026-12-02",
