@@ -1,17 +1,17 @@
 {
   "tw": {
-    "lastRun": "2026-12-03T10:15:41.041Z",
-    "latestSessionDate": "2026-12-03",
+    "lastRun": "2026-12-04T15:52:16.468Z",
+    "latestSessionDate": "2026-12-04",
     "watchlistCount": 67,
-    "fullMarketCount": 1396,
+    "fullMarketCount": 1395,
     "ok": true,
     "complete": true
   },
   "tpex": {
-    "lastRun": "2026-12-03T10:15:52.014Z",
-    "latestSessionDate": "2026-12-03",
+    "lastRun": "2026-12-04T15:52:34.319Z",
+    "latestSessionDate": "2026-12-04",
     "watchlistCount": 12,
-    "fullMarketCount": 13766,
+    "fullMarketCount": 13719,
     "ok": false,
     "complete": false
   },
@@ -58,41 +58,27 @@
       "stale": false,
       "complete": true,
       "fullMarket": {
-        "count": 1396,
-        "snapshotDate": "2026-12-02",
+        "count": 1395,
+        "snapshotDate": "2026-12-03",
         "taiex": true
       },
-      "lastSuccessfulWrite": "2026-12-03T10:15:41.040Z",
-      "health": "healthy"
+      "lastSuccessfulWrite": "2026-12-04T15:52:16.468Z"
     },
     "tpex": {
       "sessionDate": "2026-12-04",
       "expectedCount": 13,
-      "actualCount": 0,
-      "missingCodes": [],
-      "resolved": {
-        "3163": "no_history",
-        "3260": "no_history",
-        "3324": "no_history",
-        "3363": "no_history",
-        "3491": "no_history",
-        "3707": "no_history",
-        "4577": "no_history",
-        "5274": "no_history",
-        "5347": "no_history",
-        "5371": "no_history",
-        "8299": "no_history",
-        "8446": "no_history",
-        "00687B": "no_history"
-      },
+      "actualCount": 12,
+      "missingCodes": [
+        "5371"
+      ],
+      "resolved": {},
       "stale": false,
-      "complete": true,
+      "complete": false,
       "fullMarket": {
-        "count": 13766,
-        "snapshotDate": "2026-12-03"
+        "count": 13719,
+        "snapshotDate": "2026-12-04"
       },
-      "lastSuccessfulWrite": "2026-12-03T10:15:52.013Z",
-      "health": "resolved-empty"
+      "lastSuccessfulWrite": "2026-12-04T15:52:34.318Z"
     },
     "us": {
       "sessionDate": "2026-12-03",
