@@ -62,23 +62,25 @@
         "snapshotDate": "2026-12-03",
         "taiex": true
       },
-      "lastSuccessfulWrite": "2026-12-04T17:00:35.657Z"
+      "lastSuccessfulWrite": "2026-12-04T17:00:35.657Z",
+      "health": "healthy"
     },
     "tpex": {
       "sessionDate": "2026-12-04",
       "expectedCount": 13,
       "actualCount": 12,
-      "missingCodes": [
-        "5371"
-      ],
-      "resolved": {},
+      "missingCodes": [],
+      "resolved": {
+        "5371": "no_history"
+      },
       "stale": false,
-      "complete": false,
+      "complete": true,
       "fullMarket": {
         "count": 13719,
         "snapshotDate": "2026-12-04"
       },
-      "lastSuccessfulWrite": "2026-12-04T17:00:44.056Z"
+      "lastSuccessfulWrite": "2026-12-04T17:00:44.056Z",
+      "health": "resolved-empty"
     },
     "us": {
       "sessionDate": "2026-12-03",
