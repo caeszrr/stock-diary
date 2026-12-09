@@ -1,17 +1,17 @@
 {
   "tw": {
-    "lastRun": "2026-12-08T20:28:12.033Z",
-    "latestSessionDate": "2026-12-08",
+    "lastRun": "2026-12-09T22:21:15.413Z",
+    "latestSessionDate": "2026-12-09",
     "watchlistCount": 67,
-    "fullMarketCount": 1395,
+    "fullMarketCount": 1398,
     "ok": true,
     "complete": true
   },
   "tpex": {
-    "lastRun": "2026-12-08T20:28:38.241Z",
-    "latestSessionDate": "2026-12-08",
+    "lastRun": "2026-12-09T22:21:27.780Z",
+    "latestSessionDate": "2026-12-09",
     "watchlistCount": 12,
-    "fullMarketCount": 13776,
+    "fullMarketCount": 13802,
     "ok": false,
     "complete": false
   },
@@ -58,48 +58,27 @@
       "stale": false,
       "complete": true,
       "fullMarket": {
-        "count": 1395,
-        "snapshotDate": "2026-12-07",
+        "count": 1398,
+        "snapshotDate": "2026-12-09",
         "taiex": true
       },
-      "lastSuccessfulWrite": "2026-12-08T20:28:12.032Z",
-      "health": "healthy",
-      "anomalies": {
-        "lowVolume": [
-          "6213"
-        ],
-        "repeatedSnapshot": []
-      }
+      "lastSuccessfulWrite": "2026-12-09T22:21:15.413Z"
     },
     "tpex": {
       "sessionDate": "2026-12-09",
       "expectedCount": 13,
-      "actualCount": 0,
+      "actualCount": 12,
       "missingCodes": [
         "5371"
       ],
-      "resolved": {
-        "3163": "no_history",
-        "3260": "no_history",
-        "3324": "no_history",
-        "3363": "no_history",
-        "3491": "no_history",
-        "3707": "no_history",
-        "4577": "no_history",
-        "5274": "no_history",
-        "5347": "no_history",
-        "8299": "no_history",
-        "8446": "no_history",
-        "00687B": "no_history"
-      },
+      "resolved": {},
       "stale": false,
       "complete": false,
       "fullMarket": {
-        "count": 13776,
-        "snapshotDate": "2026-12-08"
+        "count": 13802,
+        "snapshotDate": "2026-12-09"
       },
-      "lastSuccessfulWrite": "2026-12-08T20:28:38.241Z",
-      "health": "resolved-empty"
+      "lastSuccessfulWrite": "2026-12-09T22:21:27.780Z"
     },
     "us": {
       "sessionDate": "2026-12-08",
