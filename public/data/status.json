@@ -1,6 +1,6 @@
 {
   "tw": {
-    "lastRun": "2026-12-11T00:00:08.670Z",
+    "lastRun": "2026-12-11T01:34:02.189Z",
     "latestSessionDate": "2026-12-10",
     "watchlistCount": 67,
     "fullMarketCount": 1399,
@@ -8,7 +8,7 @@
     "complete": true
   },
   "tpex": {
-    "lastRun": "2026-12-11T00:00:48.199Z",
+    "lastRun": "2026-12-11T01:34:17.891Z",
     "latestSessionDate": "2026-12-10",
     "watchlistCount": 12,
     "fullMarketCount": 13805,
@@ -62,25 +62,23 @@
         "snapshotDate": "2026-12-10",
         "taiex": true
       },
-      "lastSuccessfulWrite": "2026-12-11T00:00:08.669Z",
-      "health": "healthy"
+      "lastSuccessfulWrite": "2026-12-11T01:34:02.189Z"
     },
     "tpex": {
       "sessionDate": "2026-12-10",
       "expectedCount": 13,
       "actualCount": 12,
-      "missingCodes": [],
-      "resolved": {
-        "5371": "no_history"
-      },
+      "missingCodes": [
+        "5371"
+      ],
+      "resolved": {},
       "stale": false,
-      "complete": true,
+      "complete": false,
       "fullMarket": {
         "count": 13805,
         "snapshotDate": "2026-12-10"
       },
-      "lastSuccessfulWrite": "2026-12-11T00:00:48.199Z",
-      "health": "resolved-empty"
+      "lastSuccessfulWrite": "2026-12-11T01:34:17.890Z"
     },
     "us": {
       "sessionDate": "2026-12-10",
