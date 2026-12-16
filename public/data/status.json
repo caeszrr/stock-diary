@@ -62,38 +62,61 @@
         "snapshotDate": "2026-12-15",
         "taiex": true
       },
-      "lastSuccessfulWrite": "2026-12-16T02:54:39.734Z"
+      "lastSuccessfulWrite": "2026-12-16T02:54:39.734Z",
+      "health": "healthy"
     },
     "tpex": {
       "sessionDate": "2026-12-15",
       "expectedCount": 13,
       "actualCount": 12,
+      "missingCodes": [],
+      "resolved": {
+        "5371": "no_history"
+      },
+      "stale": false,
+      "complete": true,
+      "fullMarket": {
+        "count": 13801,
+        "snapshotDate": "2026-12-15"
+      },
+      "lastSuccessfulWrite": "2026-12-16T02:55:03.566Z",
+      "health": "resolved-empty"
+    },
+    "us": {
+      "sessionDate": "2026-12-15",
+      "expectedCount": 20,
+      "actualCount": 0,
       "missingCodes": [
-        "5371"
+        "ARM",
+        "NVDA",
+        "AMD",
+        "MRVL",
+        "TSM",
+        "INTC",
+        "MU",
+        "SNDK",
+        "STX",
+        "DRAM",
+        "LITE",
+        "GLW",
+        "GOOG",
+        "AAPL",
+        "AMZN",
+        "TSLA",
+        "ORCL",
+        "SPCX",
+        "MP",
+        "GOOP"
       ],
       "resolved": {},
       "stale": false,
       "complete": false,
       "fullMarket": {
-        "count": 13801,
-        "snapshotDate": "2026-12-15"
-      },
-      "lastSuccessfulWrite": "2026-12-16T02:55:03.566Z"
-    },
-    "us": {
-      "sessionDate": "2026-12-14",
-      "expectedCount": 20,
-      "actualCount": 20,
-      "missingCodes": [],
-      "resolved": {},
-      "stale": false,
-      "complete": true,
-      "fullMarket": {
         "indices": "4/4",
         "calendarExpected": "2026-12-11"
       },
       "lastSuccessfulWrite": "2026-12-13T10:13:22.673Z",
-      "health": "healthy"
+      "health": "gap"
     },
     "idxTw": {
       "sessionDate": "2026-12-15",
@@ -107,7 +130,7 @@
       "health": "healthy"
     },
     "idxUs": {
-      "sessionDate": "2026-12-14",
+      "sessionDate": "2026-12-15",
       "expectedCount": 4,
       "actualCount": 4,
       "missingCodes": [],
