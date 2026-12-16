@@ -140,7 +140,7 @@
       "name_zh": "SpaceX",
       "group": "美股-科技巨頭",
       "verify": true
-    },
+    },    { "symbol": "ANT", "market": "us", "name_zh": "Anthropic", "group": "美股-科技巨頭", "verify": true },
     {
       "symbol": "MP",
       "market": "us",
