@@ -1,17 +1,17 @@
 {
   "tw": {
-    "lastRun": "2026-12-15T05:09:01.453Z",
-    "latestSessionDate": "2026-12-14",
+    "lastRun": "2026-12-16T02:54:39.734Z",
+    "latestSessionDate": "2026-12-15",
     "watchlistCount": 67,
     "fullMarketCount": 1400,
     "ok": true,
     "complete": true
   },
   "tpex": {
-    "lastRun": "2026-12-15T05:09:10.922Z",
-    "latestSessionDate": "2026-12-14",
+    "lastRun": "2026-12-16T02:55:03.566Z",
+    "latestSessionDate": "2026-12-15",
     "watchlistCount": 12,
-    "fullMarketCount": 13771,
+    "fullMarketCount": 13801,
     "ok": false,
     "complete": false
   },
@@ -59,41 +59,26 @@
       "complete": true,
       "fullMarket": {
         "count": 1400,
-        "snapshotDate": "2026-12-14",
+        "snapshotDate": "2026-12-15",
         "taiex": true
       },
-      "lastSuccessfulWrite": "2026-12-15T05:09:01.453Z",
-      "health": "healthy"
+      "lastSuccessfulWrite": "2026-12-16T02:54:39.734Z"
     },
     "tpex": {
       "sessionDate": "2026-12-15",
       "expectedCount": 13,
-      "actualCount": 0,
+      "actualCount": 12,
       "missingCodes": [
-        "5347",
-        "3707",
-        "5274",
-        "8299",
-        "3260",
-        "3324",
-        "3363",
-        "3163",
-        "3491",
-        "8446",
-        "4577",
-        "00687B"
+        "5371"
       ],
-      "resolved": {
-        "5371": "no_history"
-      },
+      "resolved": {},
       "stale": false,
       "complete": false,
       "fullMarket": {
-        "count": 13771,
-        "snapshotDate": "2026-12-14"
+        "count": 13801,
+        "snapshotDate": "2026-12-15"
       },
-      "lastSuccessfulWrite": "2026-12-15T05:09:10.922Z",
-      "health": "resolved-empty"
+      "lastSuccessfulWrite": "2026-12-16T02:55:03.566Z"
     },
     "us": {
       "sessionDate": "2026-12-14",
