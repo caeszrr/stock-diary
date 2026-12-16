@@ -50,7 +50,7 @@
   },
   "coverage": {
     "tw": {
-      "sessionDate": "2026-12-15",
+      "sessionDate": "2026-12-16",
       "expectedCount": 67,
       "actualCount": 67,
       "missingCodes": [],
@@ -66,15 +66,28 @@
       "health": "healthy"
     },
     "tpex": {
-      "sessionDate": "2026-12-15",
+      "sessionDate": "2026-12-16",
       "expectedCount": 13,
-      "actualCount": 12,
-      "missingCodes": [],
+      "actualCount": 0,
+      "missingCodes": [
+        "5371"
+      ],
       "resolved": {
-        "5371": "no_history"
+        "3163": "no_history",
+        "3260": "no_history",
+        "3324": "no_history",
+        "3363": "no_history",
+        "3491": "no_history",
+        "3707": "no_history",
+        "4577": "no_history",
+        "5274": "no_history",
+        "5347": "no_history",
+        "8299": "no_history",
+        "8446": "no_history",
+        "00687B": "no_history"
       },
       "stale": false,
-      "complete": true,
+      "complete": false,
       "fullMarket": {
         "count": 13801,
         "snapshotDate": "2026-12-15"
@@ -83,21 +96,44 @@
       "health": "resolved-empty"
     },
     "us": {
-      "sessionDate": "2026-12-14",
+      "sessionDate": "2026-12-15",
       "expectedCount": 21,
-      "actualCount": 21,
-      "missingCodes": [],
+      "actualCount": 0,
+      "missingCodes": [
+        "ARM",
+        "NVDA",
+        "AMD",
+        "MRVL",
+        "TSM",
+        "INTC",
+        "MU",
+        "SNDK",
+        "STX",
+        "DRAM",
+        "LITE",
+        "GLW",
+        "GOOG",
+        "AAPL",
+        "AMZN",
+        "TSLA",
+        "ORCL",
+        "SPCX",
+        "ANT",
+        "MP",
+        "GOOP"
+      ],
       "resolved": {},
-      "stale": true,
-      "complete": true,
+      "stale": false,
+      "complete": false,
       "fullMarket": {
         "indices": "4/4",
         "calendarExpected": "2026-12-15"
       },
-      "lastSuccessfulWrite": "2026-12-16T09:55:58.228Z"
+      "lastSuccessfulWrite": "2026-12-16T09:55:58.228Z",
+      "health": "gap"
     },
     "idxTw": {
-      "sessionDate": "2026-12-15",
+      "sessionDate": "2026-12-16",
       "expectedCount": 1,
       "actualCount": 1,
       "missingCodes": [],
