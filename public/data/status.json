@@ -16,8 +16,8 @@
     "complete": false
   },
   "us": {
-    "lastRun": "2026-12-16T10:17:14.607Z",
-    "latestSessionDate": "2026-12-14",
+    "lastRun": "2026-12-17T02:39:34.847Z",
+    "latestSessionDate": "2026-12-16",
     "watchlistCount": 21,
     "indexCount": 4,
     "failures": [],
@@ -83,7 +83,7 @@
       "health": "resolved-empty"
     },
     "us": {
-      "sessionDate": "2026-12-15",
+      "sessionDate": "2026-12-16",
       "expectedCount": 21,
       "actualCount": 21,
       "missingCodes": [],
@@ -92,10 +92,9 @@
       "complete": true,
       "fullMarket": {
         "indices": "4/4",
-        "calendarExpected": "2026-12-15"
+        "calendarExpected": "2026-12-16"
       },
-      "lastSuccessfulWrite": "2026-12-16T10:17:14.607Z",
-      "health": "healthy"
+      "lastSuccessfulWrite": "2026-12-17T02:39:34.847Z"
     },
     "idxTw": {
       "sessionDate": "2026-12-16",
