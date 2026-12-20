@@ -16,8 +16,8 @@
     "complete": false
   },
   "us": {
-    "lastRun": "2026-12-19T02:32:57.150Z",
-    "latestSessionDate": "2026-12-17",
+    "lastRun": "2026-12-20T01:16:26.448Z",
+    "latestSessionDate": "2026-12-18",
     "watchlistCount": 21,
     "indexCount": 4,
     "failures": [],
@@ -94,8 +94,7 @@
         "indices": "4/4",
         "calendarExpected": "2026-12-18"
       },
-      "lastSuccessfulWrite": "2026-12-19T02:32:57.118Z",
-      "health": "healthy"
+      "lastSuccessfulWrite": "2026-12-20T01:16:26.447Z"
     },
     "idxTw": {
       "sessionDate": "2026-12-18",
