@@ -1,17 +1,17 @@
 {
   "tw": {
-    "lastRun": "2026-12-22T15:53:22.564Z",
-    "latestSessionDate": "2026-12-22",
+    "lastRun": "2026-12-23T14:49:47.355Z",
+    "latestSessionDate": "2026-12-23",
     "watchlistCount": 67,
-    "fullMarketCount": 1405,
+    "fullMarketCount": 1406,
     "ok": true,
     "complete": true
   },
   "tpex": {
-    "lastRun": "2026-12-22T15:53:38.598Z",
-    "latestSessionDate": "2026-12-22",
+    "lastRun": "2026-12-23T14:52:33.620Z",
+    "latestSessionDate": "2026-12-23",
     "watchlistCount": 12,
-    "fullMarketCount": 13771,
+    "fullMarketCount": 13818,
     "ok": false,
     "complete": false
   },
@@ -58,42 +58,27 @@
       "stale": false,
       "complete": true,
       "fullMarket": {
-        "count": 1405,
-        "snapshotDate": "2026-12-21",
+        "count": 1406,
+        "snapshotDate": "2026-12-22",
         "taiex": true
       },
-      "lastSuccessfulWrite": "2026-12-22T15:53:22.563Z",
-      "health": "healthy"
+      "lastSuccessfulWrite": "2026-12-23T14:49:47.355Z"
     },
     "tpex": {
       "sessionDate": "2026-12-23",
       "expectedCount": 13,
-      "actualCount": 0,
+      "actualCount": 12,
       "missingCodes": [
         "5371"
       ],
-      "resolved": {
-        "3163": "no_history",
-        "3260": "no_history",
-        "3324": "no_history",
-        "3363": "no_history",
-        "3491": "no_history",
-        "3707": "no_history",
-        "4577": "no_history",
-        "5274": "no_history",
-        "5347": "no_history",
-        "8299": "no_history",
-        "8446": "no_history",
-        "00687B": "no_history"
-      },
+      "resolved": {},
       "stale": false,
       "complete": false,
       "fullMarket": {
-        "count": 13771,
-        "snapshotDate": "2026-12-22"
+        "count": 13818,
+        "snapshotDate": "2026-12-23"
       },
-      "lastSuccessfulWrite": "2026-12-22T15:53:38.598Z",
-      "health": "resolved-empty"
+      "lastSuccessfulWrite": "2026-12-23T14:52:33.619Z"
     },
     "us": {
       "sessionDate": "2026-12-22",
