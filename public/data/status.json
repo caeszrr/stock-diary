@@ -69,32 +69,55 @@
       "sessionDate": "2026-12-22",
       "expectedCount": 13,
       "actualCount": 12,
-      "missingCodes": [],
-      "resolved": {
-        "5371": "no_history"
-      },
+      "missingCodes": [
+        "5371"
+      ],
+      "resolved": {},
       "stale": false,
-      "complete": true,
+      "complete": false,
       "fullMarket": {
         "count": 13771,
         "snapshotDate": "2026-12-22"
       },
       "lastSuccessfulWrite": "2026-12-22T15:53:38.598Z",
-      "health": "resolved-empty"
+      "health": "healthy"
     },
     "us": {
-      "sessionDate": "2026-12-21",
+      "sessionDate": "2026-12-22",
       "expectedCount": 21,
-      "actualCount": 21,
-      "missingCodes": [],
+      "actualCount": 0,
+      "missingCodes": [
+        "ARM",
+        "NVDA",
+        "AMD",
+        "MRVL",
+        "TSM",
+        "INTC",
+        "MU",
+        "SNDK",
+        "STX",
+        "DRAM",
+        "LITE",
+        "GLW",
+        "GOOG",
+        "AAPL",
+        "AMZN",
+        "TSLA",
+        "ORCL",
+        "SPCX",
+        "ANT",
+        "MP",
+        "GOOP"
+      ],
       "resolved": {},
-      "stale": true,
-      "complete": true,
+      "stale": false,
+      "complete": false,
       "fullMarket": {
         "indices": "4/4",
         "calendarExpected": "2026-12-22"
       },
-      "lastSuccessfulWrite": "2026-12-23T02:42:29.812Z"
+      "lastSuccessfulWrite": "2026-12-23T02:42:29.812Z",
+      "health": "gap"
     },
     "idxTw": {
       "sessionDate": "2026-12-22",
@@ -108,7 +131,7 @@
       "health": "healthy"
     },
     "idxUs": {
-      "sessionDate": "2026-12-21",
+      "sessionDate": "2026-12-22",
       "expectedCount": 4,
       "actualCount": 4,
       "missingCodes": [],
