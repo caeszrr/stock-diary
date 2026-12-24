@@ -50,7 +50,7 @@
   },
   "coverage": {
     "tw": {
-      "sessionDate": "2026-12-23",
+      "sessionDate": "2026-12-24",
       "expectedCount": 67,
       "actualCount": 67,
       "missingCodes": [],
@@ -66,15 +66,28 @@
       "health": "healthy"
     },
     "tpex": {
-      "sessionDate": "2026-12-23",
+      "sessionDate": "2026-12-24",
       "expectedCount": 13,
-      "actualCount": 12,
-      "missingCodes": [],
+      "actualCount": 0,
+      "missingCodes": [
+        "5371"
+      ],
       "resolved": {
-        "5371": "no_history"
+        "3163": "no_history",
+        "3260": "no_history",
+        "3324": "no_history",
+        "3363": "no_history",
+        "3491": "no_history",
+        "3707": "no_history",
+        "4577": "no_history",
+        "5274": "no_history",
+        "5347": "no_history",
+        "8299": "no_history",
+        "8446": "no_history",
+        "00687B": "no_history"
       },
       "stale": false,
-      "complete": true,
+      "complete": false,
       "fullMarket": {
         "count": 13818,
         "snapshotDate": "2026-12-23"
@@ -86,29 +99,29 @@
       "sessionDate": "2026-12-23",
       "expectedCount": 21,
       "actualCount": 12,
-      "missingCodes": [],
-      "resolved": {
-        "ARM": "no_trade",
-        "SNDK": "no_trade",
-        "DRAM": "no_trade",
-        "LITE": "no_trade",
-        "GOOG": "no_trade",
-        "SPCX": "no_trade",
-        "ANT": "no_trade",
-        "MP": "no_trade",
-        "GOOP": "no_trade"
-      },
+      "missingCodes": [
+        "ARM",
+        "SNDK",
+        "DRAM",
+        "LITE",
+        "GOOG",
+        "SPCX",
+        "ANT",
+        "MP",
+        "GOOP"
+      ],
+      "resolved": {},
       "stale": false,
-      "complete": true,
+      "complete": false,
       "fullMarket": {
         "indices": "4/4",
         "calendarExpected": "2026-12-23"
       },
       "lastSuccessfulWrite": "2026-12-24T03:39:38.156Z",
-      "health": "resolved-empty"
+      "health": "healthy"
     },
     "idxTw": {
-      "sessionDate": "2026-12-23",
+      "sessionDate": "2026-12-24",
       "expectedCount": 1,
       "actualCount": 1,
       "missingCodes": [],
