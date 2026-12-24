@@ -69,42 +69,43 @@
       "sessionDate": "2026-12-23",
       "expectedCount": 13,
       "actualCount": 12,
-      "missingCodes": [],
-      "resolved": {
-        "5371": "no_history"
-      },
-      "stale": false,
-      "complete": true,
-      "fullMarket": {
-        "count": 13818,
-        "snapshotDate": "2026-12-23"
-      },
-      "lastSuccessfulWrite": "2026-12-23T15:49:18.158Z",
-      "health": "resolved-empty"
-    },
-    "us": {
-      "sessionDate": "2026-12-23",
-      "expectedCount": 21,
-      "actualCount": 12,
       "missingCodes": [
-        "ARM",
-        "SNDK",
-        "DRAM",
-        "LITE",
-        "GOOG",
-        "SPCX",
-        "ANT",
-        "MP",
-        "GOOP"
+        "5371"
       ],
       "resolved": {},
       "stale": false,
       "complete": false,
       "fullMarket": {
+        "count": 13818,
+        "snapshotDate": "2026-12-23"
+      },
+      "lastSuccessfulWrite": "2026-12-23T15:49:18.158Z",
+      "health": "healthy"
+    },
+    "us": {
+      "sessionDate": "2026-12-23",
+      "expectedCount": 21,
+      "actualCount": 12,
+      "missingCodes": [],
+      "resolved": {
+        "ARM": "no_trade",
+        "SNDK": "no_trade",
+        "DRAM": "no_trade",
+        "LITE": "no_trade",
+        "GOOG": "no_trade",
+        "SPCX": "no_trade",
+        "ANT": "no_trade",
+        "MP": "no_trade",
+        "GOOP": "no_trade"
+      },
+      "stale": false,
+      "complete": true,
+      "fullMarket": {
         "indices": "4/4",
         "calendarExpected": "2026-12-23"
       },
-      "lastSuccessfulWrite": "2026-12-24T02:51:19.844Z"
+      "lastSuccessfulWrite": "2026-12-24T02:51:19.844Z",
+      "health": "resolved-empty"
     },
     "idxTw": {
       "sessionDate": "2026-12-23",
@@ -118,7 +119,7 @@
       "health": "healthy"
     },
     "idxUs": {
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "expectedCount": 4,
       "actualCount": 4,
       "missingCodes": [],
