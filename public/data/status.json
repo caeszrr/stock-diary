@@ -16,7 +16,7 @@
     "complete": false
   },
   "us": {
-    "lastRun": "2026-12-24T02:51:19.845Z",
+    "lastRun": "2026-12-24T03:39:38.156Z",
     "latestSessionDate": "2026-12-23",
     "watchlistCount": 12,
     "indexCount": 4,
@@ -86,26 +86,25 @@
       "sessionDate": "2026-12-23",
       "expectedCount": 21,
       "actualCount": 12,
-      "missingCodes": [],
-      "resolved": {
-        "ARM": "no_trade",
-        "SNDK": "no_trade",
-        "DRAM": "no_trade",
-        "LITE": "no_trade",
-        "GOOG": "no_trade",
-        "SPCX": "no_trade",
-        "ANT": "no_trade",
-        "MP": "no_trade",
-        "GOOP": "no_trade"
-      },
+      "missingCodes": [
+        "ARM",
+        "SNDK",
+        "DRAM",
+        "LITE",
+        "GOOG",
+        "SPCX",
+        "ANT",
+        "MP",
+        "GOOP"
+      ],
+      "resolved": {},
       "stale": false,
-      "complete": true,
+      "complete": false,
       "fullMarket": {
         "indices": "4/4",
         "calendarExpected": "2026-12-23"
       },
-      "lastSuccessfulWrite": "2026-12-24T02:51:19.844Z",
-      "health": "resolved-empty"
+      "lastSuccessfulWrite": "2026-12-24T03:39:38.156Z"
     },
     "idxTw": {
       "sessionDate": "2026-12-23",
