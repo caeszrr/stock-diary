@@ -7,6 +7,7 @@
   "tw": [
     "2026-07-10",
     "2026-10-23",
+    "2026-12-25",
     "2027-01-01",
     "2027-02-02",
     "2027-02-03",
@@ -97,12 +98,22 @@
     },
     {
       "date": "2026-10-23",
-      "confirmedAt": "2026-10-23T12:52:46.384Z",
       "evidence": {
         "wallClock": "passed",
         "twse": "healthy-empty",
         "tpex": "healthy-empty",
         "confirmedAt": "2026-10-23T12:52:46.384Z"
+      },
+      "confirmedAt": "2026-10-23T12:52:46.384Z"
+    },
+    {
+      "date": "2026-12-25",
+      "confirmedAt": "2026-12-25T08:01:23.575Z",
+      "evidence": {
+        "wallClock": "passed",
+        "twse": "healthy-empty",
+        "tpex": "healthy-empty",
+        "confirmedAt": "2026-12-25T08:01:23.575Z"
       }
     }
   ]
