@@ -1,17 +1,17 @@
 {
   "tw": {
-    "lastRun": "2026-12-28T19:01:31.334Z",
-    "latestSessionDate": "2026-12-28",
+    "lastRun": "2026-12-29T15:44:10.965Z",
+    "latestSessionDate": "2026-12-29",
     "watchlistCount": 67,
     "fullMarketCount": 1406,
     "ok": true,
     "complete": true
   },
   "tpex": {
-    "lastRun": "2026-12-28T19:01:42.366Z",
-    "latestSessionDate": "2026-12-28",
+    "lastRun": "2026-12-29T15:44:51.797Z",
+    "latestSessionDate": "2026-12-29",
     "watchlistCount": 12,
-    "fullMarketCount": 13797,
+    "fullMarketCount": 13837,
     "ok": false,
     "complete": false
   },
@@ -50,7 +50,7 @@
   },
   "coverage": {
     "tw": {
-      "sessionDate": "2026-12-28",
+      "sessionDate": "2026-12-29",
       "expectedCount": 67,
       "actualCount": 67,
       "missingCodes": [],
@@ -59,28 +59,26 @@
       "complete": true,
       "fullMarket": {
         "count": 1406,
-        "snapshotDate": "2026-12-24",
+        "snapshotDate": "2026-12-28",
         "taiex": true
       },
-      "lastSuccessfulWrite": "2026-12-28T19:01:31.334Z",
-      "health": "healthy"
+      "lastSuccessfulWrite": "2026-12-29T15:44:10.964Z"
     },
     "tpex": {
-      "sessionDate": "2026-12-28",
+      "sessionDate": "2026-12-29",
       "expectedCount": 13,
       "actualCount": 12,
-      "missingCodes": [],
-      "resolved": {
-        "5371": "no_history"
-      },
+      "missingCodes": [
+        "5371"
+      ],
+      "resolved": {},
       "stale": false,
-      "complete": true,
+      "complete": false,
       "fullMarket": {
-        "count": 13797,
-        "snapshotDate": "2026-12-28"
+        "count": 13837,
+        "snapshotDate": "2026-12-29"
       },
-      "lastSuccessfulWrite": "2026-12-28T19:01:42.366Z",
-      "health": "resolved-empty"
+      "lastSuccessfulWrite": "2026-12-29T15:44:51.797Z"
     },
     "us": {
       "sessionDate": "2026-12-28",
