@@ -1,6 +1,6 @@
 {
   "tw": {
-    "lastRun": "2026-12-31T16:25:38.016Z",
+    "lastRun": "2027-01-01T15:46:05.730Z",
     "latestSessionDate": "2026-12-31",
     "watchlistCount": 67,
     "fullMarketCount": 1406,
@@ -8,7 +8,7 @@
     "complete": true
   },
   "tpex": {
-    "lastRun": "2026-12-31T16:25:52.792Z",
+    "lastRun": "2027-01-01T15:48:04.198Z",
     "latestSessionDate": "2026-12-31",
     "watchlistCount": 12,
     "fullMarketCount": 13731,
@@ -59,11 +59,10 @@
       "complete": true,
       "fullMarket": {
         "count": 1406,
-        "snapshotDate": "2026-12-30",
+        "snapshotDate": "2026-12-31",
         "taiex": true
       },
-      "lastSuccessfulWrite": "2026-12-31T16:25:38.016Z",
-      "health": "healthy"
+      "lastSuccessfulWrite": "2027-01-01T15:46:05.730Z"
     },
     "tpex": {
       "sessionDate": "2026-12-31",
@@ -79,8 +78,7 @@
         "count": 13731,
         "snapshotDate": "2026-12-31"
       },
-      "lastSuccessfulWrite": "2026-12-31T16:25:52.693Z",
-      "health": "healthy"
+      "lastSuccessfulWrite": "2027-01-01T15:48:04.198Z"
     },
     "us": {
       "sessionDate": "2026-12-31",
